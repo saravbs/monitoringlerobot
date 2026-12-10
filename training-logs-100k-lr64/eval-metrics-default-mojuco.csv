@@ -1,0 +1,6 @@
+name,success_rate_pct,n_success,n_episodes,eval_s,eval_ep_s
+libero_spatial,73.6,368,500,,
+libero_object,58.0,290,500,,
+libero_goal,76.4,382,500,,
+libero_10,47.8,239,500,,
+overall,63.95,1279,2000,7964.601904153824,3.9823009524345396

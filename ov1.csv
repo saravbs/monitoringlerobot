@@ -1,0 +1,7 @@
+experiment_name,spatial_accuracy,spatial_success_number,object_accuracy,object_success_number,goal_accuracy,goal_success_number,libero10_accuracy,libero10_success_number,overall_accuracy,overall_success_number,average_time_seconds,total_time_minutes
+evallog-200k-default.log,78.2,391,51.8,259,79.6,398,55.4,277,66.25,1325,5.1024,170.0811
+evallog-200k-10.log,89.0,445,85.4,427,91.4,457,65.6,328,82.85,1657,6.0096,200.3197
+evallog-q-vitv2-int8.log,80.2,401,49.4,247,78.6,393,55.6,278,65.95,1319,5.734,191.1333
+evallog-q-llm-int8.log,77.6,388,51.4,257,78.0,390,56.4,282,65.85,1317,5.1477,171.5907
+evallog-q-project-int8.log,78.6,393,52.0,260,80.2,401,55.0,275,66.45,1329,5.1589,171.9633
+evallog-q-action-int8.log,77.6,388,52.6,263,77.4,387,55.4,277,65.75,1315,5.2975,176.5837
